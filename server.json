@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.visionboardfinance/visionboard-finance",
+  "title": "VisionBoard Finance & Catalysts MCP",
+  "description": "Live US macro, S&P sectors, oil & crack spreads, Phase 2/3 biotech catalysts, options & squeezes.",
+  "version": "2.1.1",
+  "websiteUrl": "https://visionboardfinance.com/mcp",
+  "repository": {
+    "url": "https://github.com/BergerBerger/visionboard-finance-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://visionboardfinance.com/mcp"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://visionboardfinance.com/mcp/public"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://visionboardfinance.com/mcp/oauth"
+    }
+  ]
+}

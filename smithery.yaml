@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      visionboardApiKey:
+        type: string
+        description: Optional VisionBoard Pro MCP key (vbf_live_...) or HyperEVM wallet (0x...) holding >= 100 VBV. Leave empty for free daily preview quota.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/mcp-server.mjs'],
+      env: config && config.visionboardApiKey ? { VISIONBOARD_API_KEY: config.visionboardApiKey } : {}
+    })

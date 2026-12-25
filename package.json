@@ -1,0 +1,53 @@
+{
+  "name": "visionboard-finance-mcp",
+  "version": "2.1.1",
+  "description": "Zero-dependency Model Context Protocol (MCP) server for VisionBoard Finance (https://visionboardfinance.com/mcp) — 7 live read-only desks covering 18,600+ Phase 2/3 ClinicalTrials.gov biotech catalysts, 100-pt NCT protocol audits, options implied moves, WTI/Brent & 3-2-1 refinery crack spreads, US macro business-cycle & shadow CPI/U-6, S&P 500 11-sector rotation, and short-squeeze rankings.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://visionboardfinance.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/BergerBerger/visionboard-finance-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/BergerBerger/visionboard-finance-mcp/issues"
+  },
+  "bin": {
+    "visionboard-finance-mcp": "./bin/mcp-server.mjs"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE",
+    "server.json",
+    "glama.json",
+    "smithery.yaml"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "finance",
+    "macroeconomics",
+    "biotech",
+    "clinical-trials",
+    "fda",
+    "options",
+    "oil",
+    "commodities",
+    "short-squeeze",
+    "fred",
+    "chatgpt",
+    "claude",
+    "cursor"
+  ],
+  "scripts": {
+    "start": "node ./bin/mcp-server.mjs",
+    "mcp": "node ./bin/mcp-server.mjs",
+    "test": "node --test ./test/*.test.mjs"
+  }
+}
