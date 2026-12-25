@@ -1,4 +1,6 @@
 # VisionBoard Finance & Catalysts MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bergerberger-visionboard-finance-mcp-719049fe/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bergerberger-visionboard-finance-mcp-719049fe)
+
 
 Remote **Streamable-HTTP** and zero-dependency **Stdio** Model Context Protocol (`MCP`) server for [VisionBoard Finance](https://visionboardfinance.com/mcp) — connecting **ChatGPT**, **Claude Code**, **Claude Desktop / Web**, **Cursor**, **VS Code**, **Cline**, and **Windsurf** to 7 live financial, macroeconomic, energy, options, and clinical trial desks.
 
